@@ -1,11 +1,13 @@
 Week 1
 19.04
+---------
 Read up on existing solutions
 Find interesting approaches
 Find ideas to improve said approaches
 -----------
 Week 2 
 26.04.
+----------
 a) get something basic running so that we have something we can build on 
          - 2 models on 2 datasets running 
          - NN for transfer learning on the 2 transformers
@@ -20,6 +22,7 @@ D) find a name for the group that we need to submit
 ------------
 Week 3
 03.05.
+------------
 a) get something basic running so that we have something we can build on 
          - 2 models on 2 datasets running 
          - NN for transfer learning on the 2 transformers
@@ -29,6 +32,7 @@ a) get something basic running so that we have something we can build on
 ---------
 Week 4
 10.05
+----------
 a) get something basic running so that we have something we can build on 
          - 2 models on 2 datasets running 
          - NN for transfer learning on the 2 transformers
@@ -38,6 +42,7 @@ a) get something basic running so that we have something we can build on
 ----------
 Week 5
 17.05
+----------
 a) get something basic running so that we have something we can build on 
          - 2 models on 2 datasets running 
          - NN for transfer learning on the 2 transformers
