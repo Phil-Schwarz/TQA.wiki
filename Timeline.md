@@ -13,7 +13,15 @@ Week 2
 26.04.
 ----------
 
-a) get something basic running so that we have something we can build on (STG for week 5)
+a) find a game plan for future weeks (what are we planning to do first, then next etc.)
+
+     - STG: get basic version running (accuracy etc. irrelevant as long as solution is plausible)
+
+     - LTG: investigate other datasets, investigate other transformer models, improve combiner network (hyperparameters etc.), try different fact retriever methods
+
+b) find concrete ideas for our approaches (what do we want to try, in what way, and what is the concrete reason we want to try this) 
+
+c) get something basic running so that we have something we can build on (STG for week 5)
 
          - 2 models on 2 datasets running 
 
@@ -21,15 +29,7 @@ a) get something basic running so that we have something we can build on (STG fo
 
          - simple fact retriever 
 
-B) find concrete ideas for our approaches (what do we want to try, in what way, and what is the concrete reason we want to try this) 
-
-C) find a game plan for future weeks (what are we planning to do first, then next etc.)
-
-     - STG: get basic version running (accuracy etc. irrelevant as long as solution is plausible)
-
-     - LTG: investigate other datasets, investigate other transformer models, improve combiner network (hyperparameters etc.), try different fact retriever methods
-
-D) find a name for the group that we need to submit
+d) find a name for the group that we need to submit
 
 ------------
 Week 3
