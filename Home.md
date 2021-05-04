@@ -1,1 +1,1 @@
-Welcome to the Fachpraktikum-AI wiki!
+Welcome to the TQA wiki!
