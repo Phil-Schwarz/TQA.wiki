@@ -1,0 +1,1 @@
+Until otherwise clarified Meetings on Fridays 16:00 CET.
