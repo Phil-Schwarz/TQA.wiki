@@ -17,6 +17,11 @@ https://huggingface.co/transformers/model_doc/bert.html#bertformultiplechoice
 https://huggingface.co/transformers/model_doc/albert.html#tfalbertformultiplechoice
 
 
+SebiSebi Datamine git
+
+https://github.com/SebiSebi/DataMine
+
+
 entity linking explained (at the beginning of the video)
 
 https://www.youtube.com/watch?v=8u57WSXVpmw
