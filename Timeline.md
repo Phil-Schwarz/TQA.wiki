@@ -52,6 +52,8 @@ b) divide tasks up
 
          - Philippe on Document retriever
 
+c) get access to unicluster
+
 ---------
 Week 4
 10.05
