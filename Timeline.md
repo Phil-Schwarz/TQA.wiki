@@ -12,8 +12,6 @@ a) get something basic running so that we have something we can build on
          - 2 models on 2 datasets running 
          - NN for transfer learning on the 2 transformers
          - able to fine tune NN on ARC
-- CON
-
 B) find concrete ideas for our approaches (what do we want to try, in what way, and what is the concrete reason we want to try this) 
 C) find a game plan for future weeks (what are we planning to do first, then next etc.)
      - STG: get basic version running (accuracy etc. irrelevant as long as solution is plausible)
