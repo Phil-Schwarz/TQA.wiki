@@ -17,9 +17,9 @@ a) get something basic running so that we have something we can build on (STG fo
 
          - 2 models on 2 datasets running 
 
-         - NN for transfer learning on the 2 transformers
+         - NN for transfer learning on the 2 transformers fine tuned on ARC
 
-         - able to fine tune NN on ARC
+         - simple fact retriever 
 
 B) find concrete ideas for our approaches (what do we want to try, in what way, and what is the concrete reason we want to try this) 
 
@@ -40,9 +40,9 @@ a) get something basic running so that we have something we can build on (STG fo
 
          - 2 models on 2 datasets running 
 
-         - NN for transfer learning on the 2 transformers
+         - NN for transfer learning on the 2 transformers fine tuned on ARC
 
-         - able to fine tune NN on ARC
+         - simple fact retriever 
 
 b) divide tasks up 
 
@@ -63,9 +63,9 @@ a) get something basic running so that we have something we can build on (STG fo
 
          - 2 models on 2 datasets running 
 
-         - NN for transfer learning on the 2 transformers
+         - NN for transfer learning on the 2 transformers fine tuned on ARC
 
-         - able to fine tune NN on ARC
+         - simple fact retriever 
 
 ----------
 Week 5
