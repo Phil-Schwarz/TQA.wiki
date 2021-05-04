@@ -93,8 +93,10 @@ Week 11
 Week 12
 12.07.
 -----------
+
 **Deadline Week**
 last touch-ups
+
 -------------
 Week 13 
 19.07
