@@ -30,27 +30,26 @@ a) get something basic running so that we have something we can build on
          - 2 models on 2 datasets running 
          - NN for transfer learning on the 2 transformers
          - able to fine tune NN on ARC
-- CON
 
 ---------
 Week 4
 10.05
 ----------
+
 a) get something basic running so that we have something we can build on 
          - 2 models on 2 datasets running 
          - NN for transfer learning on the 2 transformers
          - able to fine tune NN on ARC
-- CON
 
 ----------
 Week 5
 17.05
 ----------
+
 a) get something basic running so that we have something we can build on 
          - 2 models on 2 datasets running 
          - NN for transfer learning on the 2 transformers
          - able to fine tune NN on ARC
-- CON
 
 ---------
 Week 6
