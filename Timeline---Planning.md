@@ -46,11 +46,24 @@ a) get something basic running so that we have something we can build on (STG fo
 
 b) divide tasks up 
 
-         - Siyu on Transformer models
+Siyu on Transformer models:
 
-         - Sabri on NN 
+1. 2 models with 4 outputs each for estimate of individual answer
 
-         - Philippe on Document retriever
+2. 2 different openbook models for ease of process?
+
+
+Sabri on NN: 
+
+1. 8 inputs, 4 outputs NN (1 output for each answer)
+
+2. investigate if question as additional input?
+
+
+Philippe on Document retriever:
+
+1. implement openbook retriever as suggested in paper
+
 
 c) get access to unicluster
 
