@@ -26,7 +26,7 @@ Week 3
 * Sabri Bektas
   - Responsible for "Combiner" Neural Network
   - Investigating on different Neural Network architectures for Question Answering amongst them [Multiple-Choice Question Answering](https://drive.google.com/file/d/15K3lgiYLHvUb1zKf8x_F8LwY9o5pQhQ6/view)
-  - Playing around with LSTM Models
+  - Playing around with LSTM Models and sketching first look of NN structure
 
 ---------
 Week 4
@@ -34,6 +34,12 @@ Week 4
 * Siyu Chen
   - Get the fine-tuning working on [RACE dataset](https://www.cs.cmu.edu/~glai1/data/race/) with AlbertModel using python library [transformers](https://huggingface.co/transformers/model_doc/albert.html#albertmodel) in [Google Colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true) with GPU support
   - Define the interface between Document Retriever part and Document Reader part together with Philippe Schwarz
+
+* Sabri Bektas
+  - started implementing combiner network with LSTM layer
+  - looked into ZeroQA approach for implementation and model details
+  - played around with RNN Models
+  - generated random test data to train neural network
 
 ----------
 Week 5
@@ -43,10 +49,17 @@ Week 5
   - Implement the basic pipeline for fine-tuning, checkpoints file saving, and checkpoints file loading
   - Fine-tuning on RACE dataset continuely
 
+* Sabri Bektas
+  - Trained NN with generated random test data to check input and outshapes of the model
+
 ---------
 Week 6
 31.05.
-University holidays 
+University holidays
+* Sabri Bektas
+  - implemented preprocessing of input data retrieved from coop work of Siyu and Philippe
+  - training frist time of the NN with usefull data
+  - getting knowledge about BILSTM layers
 
 -----------
 Week 7
@@ -54,12 +67,24 @@ Week 7
 * Siyu Chen
   - Fine-tuning on [CosmosQA dataset](https://wilburone.github.io/cosmos/)
 
+* Sabri Bektas
+  - finetuning the NN
+  - preprocessing data for one additional model CQA3
+  - training NN with 3 transformer model inputs and new BILSTM layer
+  - informing about GRU Layers
+
 ---------
 Week 8
 14.06.
 * Siyu Chen
   - Set up environment in [BwUniCluster](https://wiki.bwhpc.de/e/BwUniCluster_2.0_User_Access) for fine-tuning
   - Work on existing models for OpenBook dataset, RACE dataset and CosmosQA dataset to improve performance on test dataset, i.e. increase the accuracy scores on test dataset.
+
+* Sabri Bektas
+  - finetuning the NN
+  - preprocessing data for new input shape resulting of returning output of transformer models without last hidden layer
+  - Set up environment in [BwUniCluster](https://wiki.bwhpc.de/e/BwUniCluster_2.0_User_Access) because of Memory issues and access restrictions on google colab
+
 
 ---------
 Week 9
