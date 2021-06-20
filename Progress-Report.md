@@ -1,15 +1,16 @@
 Week 1
 19.04.
-* Siyu Chen
+* Siyu Chen, Sabri Bektas, Philippe Schwarz
   - Read some papers about existing approaches to solve Question-Answering tasks. For example, the papers in the following.
     - [Reading Wikipedia to Answer Open-Domain Questions](https://arxiv.org/pdf/1704.00051.pdf)
     - [Multiple-Choice Question Answering](https://drive.google.com/file/d/15K3lgiYLHvUb1zKf8x_F8LwY9o5pQhQ6/view)
     - [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://www.aclweb.org/anthology/N19-1423/) 
     - [Bidirectional Attention Flow for Machine Comprehension](https://openreview.net/forum?id=HJ0UKP9ge)
+
 ---------
 Week 2
 26.04.
-* Siyu Chen
+* Siyu Chen, Sabri Bektas, Philippe Schwarz
   - Get familiar with the QA task and the structure of [ARC dataset](https://allenai.org/data/arc)
   - Find out ideas and invent new ideas to improve the existing models for QA task
   - Decide using ideas from [ZeroQA paper](https://drive.google.com/file/d/15K3lgiYLHvUb1zKf8x_F8LwY9o5pQhQ6/view), i.e transfer learning for Question Answering task
@@ -21,6 +22,11 @@ Week 3
 * Siyu Chen
   - Responsible for Document Reader part, i.e. fine-tuning on the different datasets with different models which are used for transfer learning model
   - Get the fine-tuning working on [OpenBook dataset](https://allenai.org/data/open-book-qa) with BertModel, AlbertModel and DistilBertModel using python library [transformers](https://huggingface.co/transformers/model_doc/albert.html#albertmodel) in [Google Colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true) with GPU support
+
+* Sabri Bektas
+  - Responsible for "Combiner" Neural Network
+  - Investigating on different Neural Network architectures for Question Answering amongst them [Multiple-Choice Question Answering](https://drive.google.com/file/d/15K3lgiYLHvUb1zKf8x_F8LwY9o5pQhQ6/view)
+  - Playing around with LSTM Models
 
 ---------
 Week 4
