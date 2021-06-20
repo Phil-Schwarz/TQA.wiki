@@ -28,6 +28,13 @@ Week 3
   - Investigating on different Neural Network architectures for Question Answering amongst them [Multiple-Choice Question Answering](https://drive.google.com/file/d/15K3lgiYLHvUb1zKf8x_F8LwY9o5pQhQ6/view)
   - Playing around with LSTM Models and sketching first look of NN structure
 
+* Philippe Schwarz
+  - Responsible for Retriever
+  - Get Unicluster access
+  - Trouble installing pylucene for lucene-based TF-IDF search -> embedding-vector-space approach for quick fix to have something running
+  - Implemented retriever on embedding-vector-space basis using UKPLab’s sentence transformer library to create embeddings, Spotify’s annoy library for indexing and cosine distance neighbor retrieval
+  - embedding-vector-space retriever too slow for bigger tasks, will have to switch to elasticsearch
+
 ---------
 Week 4
 10.05
@@ -41,6 +48,16 @@ Week 4
   - played around with RNN Models
   - generated random test data to train neural network
 
+* Philippe Schwarz
+  - Created Git Wiki/Projects
+  - Trouble installing libraries and packages on unicluster -> support helped
+  - Implemented Elasticsearch retriever using Haystack 
+  - indexed arc corpus
+  - defined Model interface for data retrieval
+  - Created data for OB training (unicluster full, difficulties with 30 min dev partitions) (snapshot useful to switch to colab?)
+  - defined NN interface (trouble with cuda splitting only part of the model inputs)
+
+
 ----------
 Week 5
 17.05
@@ -52,6 +69,12 @@ Week 5
 * Sabri Bektas
   - Trained NN with generated random test data to check input and outshapes of the model
 
+* Philippe Schwarz
+  - !!!!!!!!!!!!!!Have to add once back home on own PC, don't have my notes on my laptop!!!!!!!!!!!!!!!!!!!
+  - Generate NN datasets for OB and Race (trouble with cuda)
+  - Trouble creating snapshots
+
+
 ---------
 Week 6
 31.05.
@@ -60,6 +83,13 @@ University holidays
   - implemented preprocessing of input data retrieved from coop work of Siyu and Philippe
   - training frist time of the NN with usefull data
   - getting knowledge about BILSTM layers
+
+* Philippe Schwarz
+  - !!!!!!!!!!!!!!Have to add once back home on own PC, don't have my notes on my laptop!!!!!!!!!!!!!!!!!!!
+  - Generate NN datasets for OB and Race (trouble with cuda)
+  - Trouble creating snapshots
+  - Started implementing Wiki-based index
+
 
 -----------
 Week 7
@@ -73,6 +103,13 @@ Week 7
   - training NN with 3 transformer model inputs and new BILSTM layer
   - informing about GRU Layers
 
+* Philippe Schwarz
+  - indexed Wiki-corpus using gensim (don't do it, takes forever, especially when not being smart and creating a dictionary first, then it might have been ok)
+  - Found issues with wiki model (less entries than expected and already tokenized all entires)
+  - Generated new OB data for model training
+  - Trouble creating snapshots (now given up, too time-consuming for no real benefit anymore)
+  - Generated new NN data with the 3 models
+
 ---------
 Week 8
 14.06.
@@ -85,6 +122,11 @@ Week 8
   - preprocessing data for new input shape resulting of returning output of transformer models without last hidden layer
   - Set up environment in [BwUniCluster](https://wiki.bwhpc.de/e/BwUniCluster_2.0_User_Access) because of Memory issues and access restrictions on google colab
 
+* Philippe Schwarz
+  - found solution to missing entries -> less than 50 words ignored
+  - Implemented hidden layer for NN datasets (giant new files)
+  - Generated new NN data with the 3 models
+  - Looking for improvements in retriever -> realized models input is 256 tokens may length, potential huge information loss. Sentence retrieval or smaller document size needed.
 
 ---------
 Week 9
@@ -93,6 +135,12 @@ Week 9
   - Fine-tuning on [Commonsense QA dataset](https://www.tau-nlp.org/commonsenseqa) with context or paragraph from Document Retriever part from Philippe Schwarz, since no supporting context is available for this dataset
   - Fine-tuning on OpenBook dataset with context or paragraph from Document Retriever part from Philippe Schwarz
   - Fine-tuning on all four datasets, i.e. OpenBook dataset, RACE dataset, CosmosQA dataset, and CommonsenseQA dataset with `MAX_LEN = 512` for `tokenizer`, before we just used `MAX_LEN = 256` for `tokenizer` which is not enough when using Document Retriever part
+
+* Philippe Schwarz
+  - Generated new OB and Commonsense data with 512 max_len (first with 1024, but later found incompatible)
+  - Implemented pooling layer for NN datasets (normal file sizes again)
+  - Generated new NN data with the 4 models
+  - Sentence retrieval or smaller document size needed. Looking into possibilities that don't take 30 hours to complete.
 
 ----------
 Week 10
