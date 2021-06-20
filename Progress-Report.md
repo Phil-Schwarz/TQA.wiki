@@ -6,8 +6,6 @@ Week 1
     - [Multiple-Choice Question Answering](https://drive.google.com/file/d/15K3lgiYLHvUb1zKf8x_F8LwY9o5pQhQ6/view)
     - [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://www.aclweb.org/anthology/N19-1423/) 
     - [Bidirectional Attention Flow for Machine Comprehension](https://openreview.net/forum?id=HJ0UKP9ge)
-  - Get familiar with the QA task and the structure of [ARC dataset](https://allenai.org/data/arc)
-  - Find out ideas and invent new ideas to improve the existing models for QA task
 ---------
 Week 2
 26.04.
