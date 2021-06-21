@@ -132,6 +132,7 @@ Week 8
 Week 9
 21.06
 * Siyu Chen
+  - Set up shared workspace in Unicluster to exchange files
   - Fine-tuning on [Commonsense QA dataset](https://www.tau-nlp.org/commonsenseqa) with context or paragraph from Document Retriever part from Philippe Schwarz, since no supporting context is available for this dataset
   - Fine-tuning on OpenBook dataset with context or paragraph from Document Retriever part from Philippe Schwarz
   - Fine-tuning on all four datasets, i.e. OpenBook dataset, RACE dataset, CosmosQA dataset, and CommonsenseQA dataset with `MAX_LEN = 512` for `tokenizer`, before we just used `MAX_LEN = 256` for `tokenizer` which is not enough when using Document Retriever part
