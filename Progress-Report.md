@@ -24,8 +24,9 @@ Week 3
   - Get the fine-tuning working on [OpenBook dataset](https://allenai.org/data/open-book-qa) with BertModel, AlbertModel and DistilBertModel using python library [transformers](https://huggingface.co/transformers/model_doc/albert.html#albertmodel) in [Google Colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true) with GPU support
 
 * Sabri Bektas
-  - Responsible for "Combiner" Neural Network
-  - Investigating on different Neural Network architectures for Question Answering amongst them [Multiple-Choice Question Answering](https://drive.google.com/file/d/15K3lgiYLHvUb1zKf8x_F8LwY9o5pQhQ6/view)
+  - Responsible for "Combiner" Neural Network (NN)
+  - Investigating on different NN architectures for Question Answering amongst them [Multiple-Choice Question Answering](https://drive.google.com/file/d/15K3lgiYLHvUb1zKf8x_F8LwY9o5pQhQ6/view)
+  - get to know different python libraries (pytorch, tensoflow, keras) and implement little tests
   - Playing around with LSTM Models and sketching first look of NN structure
 
 * Philippe Schwarz
@@ -43,10 +44,11 @@ Week 4
   - Define the interface between Document Retriever part and Document Reader part together with Philippe Schwarz
 
 * Sabri Bektas
-  - started implementing combiner network with LSTM layer
+  - started implementing combiner NN with LSTM layer
   - looked into ZeroQA approach for implementation and model details
   - played around with RNN Models
-  - generated random test data to train neural network
+  - specified input shapes of training data for the NN
+  - generated random test data to train NN
 
 * Philippe Schwarz
   - Created Git Wiki/Projects
@@ -67,6 +69,7 @@ Week 5
   - Fine-tuning on RACE dataset continuely
 
 * Sabri Bektas
+  - made changes on input shapes: created one big dict for the 4 possbile answers as input for NN
   - Trained NN with generated random test data to check input and outshapes of the model
 
 * Philippe Schwarz
@@ -83,6 +86,7 @@ University holidays
   - implemented preprocessing of input data retrieved from coop work of Siyu and Philippe
   - training frist time of the NN with usefull data
   - getting knowledge about BILSTM layers
+  - implementing little evaluation metrics to compare outputs of NN
 
 * Philippe Schwarz
   - !!!!!!!!!!!!!!Have to add once back home on own PC, don't have my notes on my laptop!!!!!!!!!!!!!!!!!!!
@@ -100,6 +104,7 @@ Week 7
 * Sabri Bektas
   - finetuning the NN
   - preprocessing data for one additional model CQA3
+  - made changes on input shapes due new transformer model score
   - training NN with 3 transformer model inputs and new BILSTM layer
   - informing about GRU Layers
 
@@ -119,8 +124,11 @@ Week 8
 
 * Sabri Bektas
   - finetuning the NN
+  - comparing lstm, bilstm and gru layers for the NN
   - preprocessing data for new input shape resulting of returning output of transformer models without last hidden layer
+  - major changes on input shapes and adapting model
   - Set up environment in [BwUniCluster](https://wiki.bwhpc.de/e/BwUniCluster_2.0_User_Access) because of Memory issues and access restrictions on google colab
+  - troubles fitting all data into ram, need to reconstruct and regenerate output of transformers 
 
 * Philippe Schwarz
   - found solution to missing entries -> less than 50 words ignored
@@ -136,6 +144,11 @@ Week 9
   - Fine-tuning on [Commonsense QA dataset](https://www.tau-nlp.org/commonsenseqa) with context or paragraph from Document Retriever part from Philippe Schwarz, since no supporting context is available for this dataset
   - Fine-tuning on OpenBook dataset with context or paragraph from Document Retriever part from Philippe Schwarz
   - Fine-tuning on all four datasets, i.e. OpenBook dataset, RACE dataset, CosmosQA dataset, and CommonsenseQA dataset with `MAX_LEN = 512` for `tokenizer`, before we just used `MAX_LEN = 256` for `tokenizer` which is not enough when using Document Retriever part
+
+* Sabri Bektas
+  - new input shape for NN therefore adapting model
+  - checking inputs and recognizing critical errors in the generated data
+  - manually finetuning NN ...
 
 * Philippe Schwarz
   - Generated new OB and Commonsense data with 512 max_len (first with 1024, but later found incompatible)
