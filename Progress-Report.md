@@ -159,6 +159,11 @@ Week 9
 ----------
 Week 10
 28.06
+* Siyu Chen
+  - Use adaptive learning rate method to do fine-tuning, i.e, at the beginning larger learning rate is used to speed up convergence and during the fine-tuning smaller learning rate will be used to make sure convergence to the minimum.
+  - Use adaptive learning rate method on RACE dataset, the accuracy score on test dataset has been improved from 54% to 70%, it means that the model can correctly solve about 789 questions. 
+  - Use adaptive learning rate on OpenBook dataset with context or paragraph from Document Retriever part from Philippe Schwarz, but the accuracy score on validation dataset doesn’t increase as expected, the loss value on the validation dataset increases quickly which means overfitting occurs. 
+  - Use adaptive learning rate on OpenBook dataset with context or paragraph from the dataset itself, but the accuracy score and the loss value on the validation dataset behavior like using OpenBook with context from Document Retriever part from Philippe Schwarz. A possible explanation might be that the size of the OpenBook dataset is too small compared with the RACE dataset. A smaller initial learning rate will be investigated to see whether it works with the adaptive learning rate method.
 
 ----------
 Week 11
