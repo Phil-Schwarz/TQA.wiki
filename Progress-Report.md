@@ -165,6 +165,12 @@ Week 10
   - Use adaptive learning rate on OpenBook dataset with context or paragraph from Document Retriever part from Philippe Schwarz, but the accuracy score on validation dataset doesn’t increase as expected, the loss value on the validation dataset increases quickly which means overfitting occurs. 
   - Use adaptive learning rate on OpenBook dataset with context or paragraph from the dataset itself, but the accuracy score and the loss value on the validation dataset behavior like using OpenBook with context from Document Retriever part from Philippe Schwarz. A possible explanation might be that the size of the OpenBook dataset is too small compared with the RACE dataset. A smaller initial learning rate will be investigated to see whether it works with the adaptive learning rate method.
 
+* Philippe Schwarz
+  - Wanted to start separating existing wiki.txt for new elasticsearch index (Thursday), but Kernel does not start and so haystack and all current code not usable (seems Unicluster made an update?) 
+  - Checked python version of the environement (same), tried to update the environement (didn't work) tried to make new environement (didn't work)
+  - Contacted Support, but no response yet   
+  - Since Terminal doesn't require Kernel -> installed older elasticsearch (6.5.4) to implement new wiki using cirrus dump (doesn't seem to work, either no response with one way, or error message with the other, possibly wrong filter settings?)
+
 ----------
 Week 11
 05.07
