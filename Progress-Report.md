@@ -169,7 +169,7 @@ Week 10
   - Wanted to start separating existing wiki.txt for new elasticsearch index (Thursday), but Kernel does not start and so haystack and all current code not usable (seems Unicluster made an update?) 
   - Checked python version of the environement (same), tried to update the environement (didn't work) tried to make new environement (didn't work)
   - Contacted Support, but no response yet   
-  - Since Terminal doesn't require Kernel -> installed older elasticsearch (6.5.4) to implement new wiki using cirrus dump (doesn't seem to work, either no response with one way, or error message with the other, possibly wrong filter settings?)
+  - Since Terminal doesn't require Kernel -> downloaded wiki cirrus dump, installed older elasticsearch (6.5.4) to implement new wiki using cirrus dump (doesn't seem to work, either no response with one way, or error message with the other, possibly wrong filter settings?)
 
 ----------
 Week 11
