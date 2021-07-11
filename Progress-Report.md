@@ -165,6 +165,12 @@ Week 10
   - Use adaptive learning rate on OpenBook dataset with context or paragraph from Document Retriever part from Philippe Schwarz, but the accuracy score on validation dataset doesn’t increase as expected, the loss value on the validation dataset increases quickly which means overfitting occurs. 
   - Use adaptive learning rate on OpenBook dataset with context or paragraph from the dataset itself, but the accuracy score and the loss value on the validation dataset behavior like using OpenBook with context from Document Retriever part from Philippe Schwarz. A possible explanation might be that the size of the OpenBook dataset is too small compared with the RACE dataset. A smaller initial learning rate will be investigated to see whether it works with the adaptive learning rate method.
 
+* Sabri Bektas
+  - get to know grid search
+  - implemented keras tuner to use integrated grid search
+  - trained for about 16 hours over the week with keras tuner
+    increased accuracy of NN with the new hyperparameters by keras tuner
+
 * Philippe Schwarz
   - Wanted to start separating existing wiki.txt for new elasticsearch index (Thursday), but Kernel does not start and so haystack and all current code not usable (seems Unicluster made an update?) 
   - Checked python version of the environement (same), tried to update the environement (didn't work) tried to make new environement (didn't work)
