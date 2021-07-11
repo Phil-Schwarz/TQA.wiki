@@ -169,7 +169,7 @@ Week 10
   - get to know grid search
   - implemented keras tuner to use integrated grid search
   - trained for about 16 hours over the week with keras tuner
-    increased accuracy of NN with the new hyperparameters by keras tuner
+  - increased accuracy of NN with the new hyperparameters by keras tuner
 
 * Philippe Schwarz
   - Wanted to start separating existing wiki.txt for new elasticsearch index (Thursday), but Kernel does not start and so haystack and all current code not usable (seems Unicluster made an update?) 
