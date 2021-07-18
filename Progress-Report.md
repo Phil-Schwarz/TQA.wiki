@@ -180,10 +180,18 @@ Week 10
 ----------
 Week 11
 05.07
+* Siyu Chen
+  - Use adaptive learning rate on Cosmos dataset using context from the dataset, but the accuracy score on validation dataset doesn’t increase as expected, the loss value on the validation dataset increases quickly which means overfitting occurs. Since no labels for test dataset are available, so only check the model on validation dataset
+  - Try to do adaptive learning rate on CommonsenseQA dataset, but no GPU nodes are available on Unicluster
+  - Document the results of experiments on Google Colab with TPU and GPU
 
 ------------
 Week 12
 12.07.
+* Siyu Chen
+  - Document the results of experiments on BWUnicluster and upload it to Github
+  - Make some figures of our proposal architecture 
+  - Prepare template slides for final presentation
 
 -------------
 Week 13 
