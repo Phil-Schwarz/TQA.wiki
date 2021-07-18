@@ -185,6 +185,13 @@ Week 11
   - Try to do adaptive learning rate on CommonsenseQA dataset, but no GPU nodes are available on Unicluster
   - Document the results of experiments on Google Colab with TPU and GPU
 
+* Philippe Schwarz
+  - Fixed Kernel issue (I didn't install the new environement properly it seems)
+  - Implemented entity linker
+  - Implemented DPR using Spacy entity linker
+  - Investigated discrepancy between pytorch and reality -> it just makes small errors, presumably because of batching and cuda?   
+  - Implemented Test-pipeline for Demo Day
+
 ------------
 Week 12
 12.07.
@@ -192,6 +199,13 @@ Week 12
   - Document the results of experiments on BWUnicluster and upload it to Github
   - Make some figures of our proposal architecture 
   - Prepare template slides for final presentation
+
+* Philippe Schwarz
+  - Ran the combined DPR/Elasticsearch trials for 100 and 200 words of DPR, no real improvement
+  - Uploaded all jupyter notebooks on Git
+  - Demo Day presentation
+  - Demo Day jupyter notebook created   
+  - Demo Day video
 
 -------------
 Week 13 
