@@ -185,6 +185,12 @@ Week 11
   - Try to do adaptive learning rate on CommonsenseQA dataset, but no GPU nodes are available on Unicluster
   - Document the results of experiments on Google Colab with TPU and GPU
 
+* Sabri Bektas:
+  - hyperparameter tuning
+  - Created Evaluation for at least one model answered question correct
+  - implemented interface for using NN in Demo Day
+  - refactoring
+
 * Philippe Schwarz
   - Fixed Kernel issue (I didn't install the new environement properly it seems)
   - Implemented entity linker
@@ -199,6 +205,12 @@ Week 12
   - Document the results of experiments on BWUnicluster and upload it to Github
   - Make some figures of our proposal architecture 
   - Prepare template slides for final presentation
+
+* Sabri Bektas:
+  - hyperparameter tuning
+  - runned NN on Uni Clusters for Demo
+  - Demo Day presentation
+  - Demo Day video
 
 * Philippe Schwarz
   - Ran the combined DPR/Elasticsearch trials for 100 and 200 words of DPR, no real improvement
